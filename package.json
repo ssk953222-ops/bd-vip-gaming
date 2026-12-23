@@ -1,7 +1,7 @@
 {
   "name": "bd-vip-gaming",
-  "version": "1.0.0",
-  "description": "BD VIP GAMING Premium Virtual Coin Platform",
+  "version": "2.0.0",
+  "description": "BD VIP GAMING Virtual Coin Platform",
   "main": "server.js",
   "scripts": {
     "start": "node server.js"
